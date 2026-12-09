@@ -20,10 +20,6 @@ public class TravelRepository implements Repository<Travel>{
     
     String url = "http://localhost:8000/api/destinations";
 
-    public TravelRepository() {
-        Config config = new Config();
-        
-    }
     @Override
     public List<Travel> findAll() {
         ResClient client = new ResClient();
